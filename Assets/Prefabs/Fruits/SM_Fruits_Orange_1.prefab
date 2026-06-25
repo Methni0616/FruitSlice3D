@@ -13,6 +13,7 @@ GameObject:
   - component: {fileID: 4782994400486689353}
   - component: {fileID: 2246603628997620665}
   - component: {fileID: 7106390886105387548}
+  - component: {fileID: -6679470021624209171}
   m_Layer: 0
   m_Name: SM_Fruits_Orange_1
   m_TagString: Untagged
@@ -140,3 +141,15 @@ SphereCollider:
   serializedVersion: 3
   m_Radius: 0.107159875
   m_Center: {x: 0.020252284, y: 0.1037545, z: -0.0076792873}
+--- !u!114 &-6679470021624209171
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1869877058872320115}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2f38c1ca8d7f48d4c8e644c7cc79ad61, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Fruit

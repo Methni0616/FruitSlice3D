@@ -13,6 +13,7 @@ GameObject:
   - component: {fileID: 2982587667777369567}
   - component: {fileID: 5184629157614288067}
   - component: {fileID: 1027308402239833561}
+  - component: {fileID: 7841445186660153000}
   m_Layer: 0
   m_Name: SM_Fruits_Apple_R1
   m_TagString: Untagged
@@ -30,7 +31,7 @@ Transform:
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
   m_LocalPosition: {x: 0, y: 3, z: 0}
-  m_LocalScale: {x: 8, y: 8, z: 8}
+  m_LocalScale: {x: 15, y: 15, z: 15}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 0}
@@ -140,3 +141,15 @@ SphereCollider:
   serializedVersion: 3
   m_Radius: 0.075262114
   m_Center: {x: -0.000000018626451, y: 0.075262114, z: -0.000000007450581}
+--- !u!114 &7841445186660153000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5699966410538049456}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2f38c1ca8d7f48d4c8e644c7cc79ad61, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Fruit

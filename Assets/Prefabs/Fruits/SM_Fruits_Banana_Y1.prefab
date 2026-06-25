@@ -13,6 +13,7 @@ GameObject:
   - component: {fileID: 5596439573730142597}
   - component: {fileID: 7314800373855535250}
   - component: {fileID: 486710252663309794}
+  - component: {fileID: -2924960227125349787}
   m_Layer: 0
   m_Name: SM_Fruits_Banana_Y1
   m_TagString: Untagged
@@ -140,3 +141,15 @@ Rigidbody:
   m_Interpolate: 0
   m_Constraints: 0
   m_CollisionDetection: 0
+--- !u!114 &-2924960227125349787
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5331200591087136570}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2f38c1ca8d7f48d4c8e644c7cc79ad61, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Fruit

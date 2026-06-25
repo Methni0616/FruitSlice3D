@@ -13,6 +13,7 @@ GameObject:
   - component: {fileID: 1250527485522735117}
   - component: {fileID: 4935516305336892370}
   - component: {fileID: 5869679324154073669}
+  - component: {fileID: 4183825467323942984}
   m_Layer: 0
   m_Name: SM_Fruits_Coconut_1
   m_TagString: Untagged
@@ -140,3 +141,15 @@ Rigidbody:
   m_Interpolate: 0
   m_Constraints: 0
   m_CollisionDetection: 0
+--- !u!114 &4183825467323942984
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3751482144859723503}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2f38c1ca8d7f48d4c8e644c7cc79ad61, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Fruit
