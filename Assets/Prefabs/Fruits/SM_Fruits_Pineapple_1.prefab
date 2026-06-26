@@ -153,3 +153,4 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 2f38c1ca8d7f48d4c8e644c7cc79ad61, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Fruit
+  juiceEffect: {fileID: 9112190696028724288, guid: c0e9921fd5bb07841b0014dfbeba76dc, type: 3}

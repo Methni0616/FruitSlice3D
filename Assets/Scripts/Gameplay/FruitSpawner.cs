@@ -3,6 +3,7 @@ using UnityEngine;
 public class FruitSpawner : MonoBehaviour
 {
     public GameObject[] fruits;
+    public GameObject bombPrefab;
 
     public float minForce = 12f;
     public float maxForce = 18f;
@@ -25,12 +26,27 @@ public class FruitSpawner : MonoBehaviour
 
         Vector3 spawnPos = new Vector3(randomX, -2f, 0);
 
+        bool spawnBomb = Random.value < 0.2f;
+
+        GameObject prefab = spawnBomb
+            ? bombPrefab
+            : fruits[randomIndex];
+
         GameObject fruit = Instantiate(
-            fruits[randomIndex],
+            prefab,
             spawnPos,
             Quaternion.identity
         );
-        fruit.transform.localScale = Vector3.one * 8f;
+
+        if (prefab == bombPrefab)
+        {
+            fruit.transform.localScale = Vector3.one * 2f;   // Adjust as needed
+        }
+        else
+        {
+            fruit.transform.localScale = Vector3.one * 8f;
+        }
+
         Rigidbody rb = fruit.GetComponent<Rigidbody>();
 
         if (rb != null)
